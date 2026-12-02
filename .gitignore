@@ -13,3 +13,4 @@ venv/
 *.pem
 *.key
 .DS_Store
+*.txt
